@@ -370,6 +370,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .sectionReveal{transform:translateY(16px)}
 @media(min-width:801px){.darkyn-reveal{transform:translate3d(0,16px,0);transition-duration:.45s!important}}
 @media(prefers-reduced-motion:reduce){.hero .eyebrow,.hero p[data-i="heroP"],.hero .heroActions,#heroVisual{animation:none!important}}
+/* LIGHT-MODE CONTRAST FIX (2026-12-11): the light theme turns the Services + Price banners white, but their texts kept the dark-theme light colours (white title, pale-lavender subtitle) — unreadable on white. Force dark text on white in light mode. */
+html[data-theme=light] .services small{color:#4a4d63!important}
+html[data-theme=light] .priceBanner b{color:#141727!important}
+html[data-theme=light] .priceBanner small{color:#4a4d63!important}
+html[data-theme=light] .services .cta{background:linear-gradient(105deg,#7357ff,#d01471)!important;color:#fff!important;border-color:transparent!important}
+html[data-theme=light] .thumb .fallback{color:#fff!important}
 </style>
 </head>
 <body>
